@@ -1,0 +1,111 @@
+{
+  "lattice_size": 150,
+  "ptm_label": "deamidoxid",
+  "random_seed": null,
+  "thermodynamics": {
+    "kBT": 0.7,
+    "pair_energy_weight": 0.5,
+    "E_WW": -15.46,
+    "E_WD": -2.24,
+    "E_DD": -2.7,
+    "E_WM": -0.867457,
+    "E_MM": -3.99739,
+    "E_DM": -3.348695,
+    "E_ws": -0.2,
+    "E_ds": -0.3,
+    "E_ms": -0.3,
+    "E_ss": 0.0
+  },
+  "provenance": {
+    "E_WW": "ORIGINAL value, preserved (wt-wt FoldX file not uploaded, so not re-verified)",
+    "E_WD": "Deamidation PTM-Normal interaction energy, kcal/mol, from your table (-2.24)",
+    "E_DD": "Deamidation PTM-PTM interaction energy, kcal/mol, from your table (-2.70)",
+    "E_WM": "FoldX 5.1 AnalyseComplex 'Interaction Energy', wt-metox_Repair, kcal/mol (-0.867457)",
+    "E_MM": "FoldX 5.1 AnalyseComplex 'Interaction Energy', metox-metox_Repair, kcal/mol (-3.99739)",
+    "E_DM": "ASSUMPTION, not FoldX: arithmetic mean of E_DD and E_MM. Replace with FoldX deamidated-metox",
+    "E_ws": "ORIGINAL value, preserved",
+    "E_ds": "ORIGINAL value, preserved (may have been derived for the truncation model; unverified for deamidation)",
+    "E_ms": "ASSUMPTION, not FoldX: set equal to E_ds. Treat as a sensitivity parameter",
+    "E_ss": "ORIGINAL value, preserved"
+  },
+  "simulation": {
+    "occupancies": [
+      0.2,
+      0.3
+    ],
+    "time_steps_list": [
+      1000000,
+      10000000
+    ],
+    "ptm_fractions": {
+      "deamidated": 0.15,
+      "met_oxidised": 0.15
+    }
+  },
+  "tracking": {
+    "max_cluster_interval": 50,
+    "time_series_interval": 500,
+    "snapshot_interval": 1000
+  },
+  "analysis": {
+    "cluster_bins": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        50
+      ],
+      [
+        51,
+        100
+      ],
+      [
+        101,
+        300
+      ]
+    ],
+    "last_two_bins": [
+      [
+        51,
+        100
+      ],
+      [
+        101,
+        300
+      ]
+    ],
+    "largest_cluster_overlay_bin": [
+      100,
+      300
+    ],
+    "animation_occupancy": 0.3,
+    "animation_time_steps": 1000000,
+    "hist_animation_range": [
+      1,
+      300
+    ],
+    "hist_animation_bins": 30,
+    "hist_animation_ylim": 200,
+    "largest_cluster_ylim": [
+      10,
+      350
+    ],
+    "largest_cluster_yticks": [
+      10,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350
+    ]
+  },
+  "output": {
+    "cluster_growth_gif": "cluster_growth.gif",
+    "lattice_evolution_gif": "lattice_evolution.gif",
+    "animation_interval_ms": 200
+  }
+}
